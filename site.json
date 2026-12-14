@@ -1,0 +1,73 @@
+{
+  "appName": "AI Anime Stories",
+  "tagline": "AI Anime Stories",
+  "description": "Create manga and anime art with an AI manga generator. Type what you imagine — Mangii turns text into panels in a chosen style. No drawing skills needed.\n\nWhether you want a single panel or a multi-panel story, Mangii is built for manga, anime, webtoon, manhwa, and comic-style art from plain language prompts. Describe characters, places, action, and mood — then generate art you can save, continue, or share.\n\n🎨 24 manga & anime art styles\n\nChoose from every supported style in the app (including Style V2 looks):\n\n• Classic Action\n\n• Modern Shonen\n\n• Cinematic Anime\n\n• Mecha Sci-Fi\n\n• American Superhero\n\n• Modern Anime\n\n• Retro Anime\n\n• Pastel\n\n• Soft Romance\n\n• Magical Girl\n\n• Mini Cute\n\n• Kawaii Sticker\n\n• Urban Drama\n\n• Dark Fantasy\n\n• Noir Comics\n\n• Cyberpunk\n\n• Korean Digital\n\n• Action Manhwa\n\n• Manhua Wuxia\n\n• Xianxia\n\n• 3D Donghua\n\n• Watercolor Anime\n\n• Sumi-e Ink\n\n• Ligne Claire\n\nNot sure which look fits? Start with a style you love, generate a panel, then switch styles on later panels to explore different moods without starting from scratch.\n\nBuild multi-panel manga stories\n\nGo beyond one-off images. Start a story, add panels step by step, and keep characters looking more consistent as your story grows. Perfect when you want a short scene, a chapter, or a longer comic you can return to later.\n\nText to manga & text to anime\n\nWrite any scene in everyday language: a duel under cherry blossoms, a neon city at night, a quiet classroom moment, or a fantasy quest. Refine with details like rain, lighting, camera angle, full color, or classic black and white so the result matches the vibe you want.\n\nSmarter prompts, less guesswork\n\nMangii helps turn rough ideas into clearer scene descriptions before the image is drawn. You stay in control of the story — the AI handles rendering the panel.\n\nVoice to manga\n\nPrefer speaking? On supported devices, describe a scene out loud and turn voice into manga or anime-style art when you do not feel like typing. Capture a visual idea the moment it hits you.\n\nCreate in your language\n\nWrite prompts in the language you think in. Mangii is localized for creators around the world, so you can stay in your own script and still generate manga-style art.\n\nFull creative control\n\nTune the scene with extra style notes, color mode, and story context. Use prior panels as continuity when building longer sequences so new panels fit the world you already started.\n\nCommunity gallery & sharing\n\nBrowse what other creators make, like favorites, and share your work with a personal link. Keep pieces private when you want, or post them when you are ready. Invite friends and earn free bonus credits when the invite offer is available.\n\nSync across devices\n\nCreate on Android, iOS, or mangii.ai. Sign in with Google or Apple so your library follows you between phone and web.\n\n💰 Free to start\n\nNew users get free credits to begin creating right away. Credits refill weekly so you can keep making art without a card on file. Want more generations? Watch short videos when available, invite friends, buy credit packs, or go Premium.\n\nPremium\n\n• 20 credits every week\n\n• No watermark on creations\n\nSubscriptions and credit packs are optional in-app purchases. Prices and offers may vary by country. Credits are consumed when a generation succeeds; generation speed and quality can vary by network conditions and quality settings.\n\nDownload Mangii and start creating manga and anime art today. Your next panel is",
+  "features": [
+    "Character creation",
+    "Character chat",
+    "Video to anime",
+    "Photo to anime",
+    "Text to manga",
+    "24 art styles",
+    "Multi-panel stories",
+    "Voice prompts",
+    "Community sharing",
+    "Library sync"
+  ],
+  "languages": [
+    "en"
+  ],
+  "companyName": "PIXAI STUDIO",
+  "companyAddress": "",
+  "contactEmail": "pixaistudioai@outlook.com",
+  "dataCollected": "",
+  "thirdParties": [
+    "Google AdMob",
+    "AppLovin MAX",
+    "Meta Audience Network",
+    "Firebase Crashlytics",
+    "Firebase Performance Monitoring",
+    "Firebase Analytics",
+    "Google Analytics"
+  ],
+  "noThirdParties": false,
+  "childrenDirected": false,
+  "hasSubscription": false,
+  "effectiveDate": "",
+  "accentColor": "",
+  "figmaUrl": "",
+  "extraNotes": "",
+  "storeUrl": null,
+  "packageName": null,
+  "store": "Google Play",
+  "platform": "android",
+  "siteUrl": null,
+  "hosting": "vercel",
+  "images": [
+    {
+      "file": "assets/img/icon.webp",
+      "source": "ccdca580-app-icon.png",
+      "feature": "App icon"
+    },
+    {
+      "file": "assets/img/character.webp",
+      "source": "cc6b030b-screenshot-01.png",
+      "feature": "Character creation"
+    },
+    {
+      "file": "assets/img/chat.webp",
+      "source": "94ce34ca-screenshot-02.png",
+      "feature": "Character chat"
+    },
+    {
+      "file": "assets/img/video.webp",
+      "source": "1b09d828-screenshot-03.png",
+      "feature": "Video to anime"
+    },
+    {
+      "file": "assets/img/photo.webp",
+      "source": "ea3f5792-screenshot-04.png",
+      "feature": "Photo to anime"
+    }
+  ]
+}
