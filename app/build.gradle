@@ -1,0 +1,37 @@
+// Optional worker validation. Hosting serves the original files directly.
+def site = rootProject.projectDir
+def pages = ['index.html', 'policies.html', 'terms.html', '404.html']
+
+tasks.register('checkSite') {
+    doLast {
+        pages.each { page ->
+            def html = new File(site, page).getText('UTF-8')
+            assert html.contains('mailto:pixaistudioai@outlook.com')
+            assert !html.contains('[IF') && !html.contains('[/IF]')
+            html.findAll(/(?:href|src)="([^"]+)"/) { match, url ->
+                if (!url.startsWith('mailto:') && !url.startsWith('https://')) {
+                    def path = url.split('#')
+                    def target = new File(site, path[0] ?: page)
+                    assert target.isFile() : "Broken link in $page to $url"
+                    if (path.size() == 2) {
+                        assert target.getText('UTF-8').contains('id="' + path[1] + '"')
+                    }
+                }
+            }
+        }
+        def images = new File(site, 'assets/img').listFiles()
+        assert images.every { it.length() <= 150000 }
+        assert images.sum { it.length() } <= 2000000
+        assert new File(site, 'app-ads.txt').getText('UTF-8').readLines() ==
+            ['# (chưa cấu hình: để file có đúng dòng chú thích này)']
+    }
+}
+
+tasks.register('assembleDebug', Sync) {
+    dependsOn 'checkSite'
+    from(site) {
+        include pages
+        include 'assets/**', 'robots.txt', 'app-ads.txt'
+    }
+    into layout.buildDirectory.dir('preview')
+}
